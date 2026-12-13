@@ -39,3 +39,39 @@ env/
 
 # Sandboxing descriptor (local host tooling)
 .sandbox.json
+
+# Agent, Sandbox & PKI Hygiene
+.DS_Store
+.agent/
+.agents/
+.antigravity/
+.gemini/
+.gsd/
+.claude/
+.cursor/
+AGENTS.md
+CLAUDE.md
+.sandbox.json
+gull_lens_audit_receipt.json
+*.pem
+*.p12
+*.pfx
+*.key
+*.csr
+*.certSigningRequest
+*.cer
+*.crt
+*.der
+*.jks
+*.keystore
+*.sig
+*.bundle
+*.mobileconfig
+*.mobileprovision
+*.command
+*.local
+*.secret
+.env
+.env.*
+!.env.example
+

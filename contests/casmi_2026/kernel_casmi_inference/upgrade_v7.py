@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-nb_path = Path(r"c:\Users\philg\Pocketgull\pocketgull\contests\casmi_2026\kernel_casmi_inference\casmi-2026-molecule-id-inference.ipynb")
+nb_path = Path(r"contests\casmi_2026\kernel_casmi_inference\casmi-2026-molecule-id-inference.ipynb")
 with open(nb_path, "r", encoding="utf-8") as fh:
     nb = json.load(fh)
 
@@ -9,7 +9,7 @@ with open(nb_path, "r", encoding="utf-8") as fh:
 nb["cells"][0]["source"] = [
     "# 🧪 Enveda CASMI 2026: Molecule ID From Tandem Mass Spectra\n",
     "### **v7 Tri-Track Cascaded Elucidation & In-Silico Fragmentation Engine**\n",
-    "**Author**: Phil Gear (`@philgear`) • **Target**: `0.450+ Top-25 Match Accuracy`\n",
+    "**Author**: The PocketGull Project Authors (`@philgear`) • **Target**: `0.450+ Top-25 Match Accuracy`\n",
     "\n",
     "---\n",
     "\n",

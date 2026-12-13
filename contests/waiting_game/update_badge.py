@@ -1,6 +1,6 @@
 import json
 
-path = r'c:\Users\philg\Pocketgull\pocketgull\contests\waiting_game\3d-knee-anatomy-simulator-and-waiting-game.ipynb'
+path = r'contests\waiting_game\3d-knee-anatomy-simulator-and-waiting-game.ipynb'
 with open(path, 'r', encoding='utf-8') as f:
     nb = json.load(f)
 

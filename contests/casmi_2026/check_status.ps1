@@ -1,3 +1,3 @@
-$env:VIRTUAL_ENV = "C:\Users\philg\contests\enveda_casmi_2026\.venv"
-$env:PYTHONPATH = "C:\Users\philg\contests\enveda_casmi_2026\.venv\Lib\site-packages"
-& "C:\Users\philg\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\python.exe" -m kaggle kernels status philgear/casmi-2026-molecule-id-inference
+$env:VIRTUAL_ENV = "$env:USERPROFILE\contests\enveda_casmi_2026\.venv"
+$env:PYTHONPATH = "$env:USERPROFILE\contests\enveda_casmi_2026\.venv\Lib\site-packages"
+& "$env:USERPROFILE\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\python.exe" -m kaggle kernels status philgear/casmi-2026-molecule-id-inference

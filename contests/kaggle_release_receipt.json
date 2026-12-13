@@ -2,7 +2,7 @@
   "semver": "1.41.2",
   "gitSha": "436c1a6b",
   "zenodoDoi": "10.5281/zenodo.18882512",
-  "dcoSignOff": "Signed-off-by: Phillip Gear <dpo@pocketgull.app>",
+  "dcoSignOff": "Signed-off-by: The PocketGull Project Authors <dpo@pocketgull.app>",
   "bigQuerySinkTable": "gen-lang-client-0540208645.kaggle_experiments.runs",
   "beyonceAudit": {
     "exists": true,

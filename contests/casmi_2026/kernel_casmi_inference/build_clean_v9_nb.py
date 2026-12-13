@@ -10,7 +10,7 @@ cells.append({
     "source": [
         "# 🧪 Enveda CASMI 2026: Molecule ID From Tandem Mass Spectra\n",
         "### **v9 Cleaned High-Yield Spectral & In-Silico Pipeline**\n",
-        "**Author**: Phil Gear (`@philgear`) • **Target**: `Breakthrough towards 0.400+`\n",
+        "**Author**: The PocketGull Project Authors (`@philgear`) • **Target**: `Breakthrough towards 0.400+`\n",
         "\n",
         "---\n",
         "\n",
@@ -535,7 +535,7 @@ nb = {
     "nbformat_minor": 5
 }
 
-nb_path = Path(r"c:\Users\philg\Pocketgull\pocketgull\contests\casmi_2026\kernel_casmi_inference\casmi-2026-molecule-id-inference.ipynb")
+nb_path = Path(r"contests\casmi_2026\kernel_casmi_inference\casmi-2026-molecule-id-inference.ipynb")
 with open(nb_path, "w", encoding="utf-8") as fh:
     json.dump(nb, fh, indent=1)
 

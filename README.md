@@ -207,7 +207,7 @@ pocketgull-submissions/
 
 ### ⚖️ License & Attribution
 
-- System & ML Architecture designed by **Phil Gear**.
+- System & ML Architecture designed by **The PocketGull Project Authors**.
 - Built for the **George B. Moody PhysioNet Challenge 2026**.
 - Released under the **MIT License**.
 

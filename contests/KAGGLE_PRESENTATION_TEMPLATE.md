@@ -1,5 +1,5 @@
 # Kaggle Notebook & Submission Markdown Presentation Template
-*Derived from Phil Gear's [3D Knee Anatomy Simulator and Waiting Game](https://www.kaggle.com/code/philgear/3d-knee-anatomy-simulator-and-waiting-game)*
+*Derived from The PocketGull Project Authors's [3D Knee Anatomy Simulator and Waiting Game](https://www.kaggle.com/code/philgear/3d-knee-anatomy-simulator-and-waiting-game)*
 
 This template establishes the official presentation standard for all Kaggle notebooks, competition milestones, and submission descriptions across PocketGull projects.
 
@@ -54,7 +54,7 @@ This template establishes the official presentation standard for all Kaggle note
 <!-- LINEAGE & AUTHOR ROW -->
 <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; padding: 10px 14px; background: #090d16; border: 1px solid #1e293b; border-radius: 3px; font-size: 12px; color: #94a3b8;">
   <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
-    <span style="color: #f8fafc; font-weight: 600;">Author: Phil Gear (<a href="https://www.kaggle.com/philgear" style="color: #06b6d4; text-decoration: none;">@philgear</a>)</span>
+    <span style="color: #f8fafc; font-weight: 600;">Author: The PocketGull Project Authors (<a href="https://www.kaggle.com/philgear" style="color: #06b6d4; text-decoration: none;">@philgear</a>)</span>
     <span>•</span>
     <span><a href="https://font.pocketgull.app" target="_blank" style="color: #06b6d4; text-decoration: none;">PocketGull Clinical Superfamily</a></span>
     <span>•</span>
@@ -206,7 +206,7 @@ This template establishes the official presentation standard for all Kaggle note
     [BENCH RECORD COMPLETED] If you found this specimen analysis valuable, please upvote!
   </div>
   <div style="font-size: 11.5px; color: #64748b; font-family: monospace;">
-    Author: Phil Gear (<a href="https://www.kaggle.com/philgear" style="color: #06b6d4; text-decoration: none;">@philgear</a>) • {{COMPETITION_TITLE}}
+    Author: The PocketGull Project Authors (<a href="https://www.kaggle.com/philgear" style="color: #06b6d4; text-decoration: none;">@philgear</a>) • {{COMPETITION_TITLE}}
   </div>
 </div>
 

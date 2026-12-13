@@ -557,7 +557,7 @@ print("=" * 65)
 print("[INFO] Kaggle Notebook Execution Complete! Ready for Submission.")""")
 
     # Save to JSON in pocketgull-submissions
-    sub_dir = "c:/Users/philg/Pocketgull/pocketgull-submissions"
+    sub_dir = "./"
     output_path = os.path.join(sub_dir, "pocketgull_physionet_2026_challenge_entry.ipynb")
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(notebook, f, indent=2)
